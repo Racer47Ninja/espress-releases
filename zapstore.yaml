@@ -1,0 +1,31 @@
+repository: https://github.com/Racer47Ninja/espress-releases
+
+pubkey: npub1zr963zzys0xqrlpgren002a0zdds0t426xlz5gcy6d6x6qca9xqqfpqa0z
+
+match: "^espress-v.*\\.apk$"
+
+name: Espress
+
+summary: "Scan any bag of coffee: rating, flavor, origin. Paid in sats."
+description: |
+  Point your phone at a bag of coffee and Espress tells you what is in it: the rating, the flavor, the origin and the roast, with reviews from people who drank it.
+
+  The first seven days are free, with everything unlocked and nothing to pay. After that, scanning continues with a plan paid on the web, in bitcoin: $25.50 for a year, or $2.99 a month charged from your own Lightning node over Nostr Wallet Connect. The app itself sells nothing.
+
+  Your history, ratings and saved coffees are never locked, paid or not.
+
+website: https://espress.coffee
+
+tags:
+  - coffee
+  - food
+
+icon: ./icon.png
+
+images:
+  - ./screenshots/01-home.jpg
+  - ./screenshots/02-coffee.jpg
+  - ./screenshots/03-facts.jpg
+  - ./screenshots/04-search.jpg
+  - ./screenshots/05-saved.jpg
+  - ./screenshots/06-profile.jpg
